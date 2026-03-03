@@ -1,0 +1,71 @@
+# Gemfile.lock
+Gemfile.lock
+
+# Ruby version manager
+.ruby-version
+.ruby-gemset
+
+# Dependencies
+/vendor/bundle/
+/.bundle/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+log/
+
+# Temporary files
+tmp/
+temp/
+
+# Test coverage
+coverage/
+.coverage
+
+# Gems
+*.gem
+*.gemspec
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# RVM
+.rvm/
+
+# Bundler
+.bundle/
+
+# Node (if using with Rails)
+node_modules/
+yarn-error.log
+
+# Rails specific
+/public/packs
+/public/packs-test
+/public/assets
+/tmp/cache/assets
+/tmp/screenshots
+
+# Database
+*.sqlite3
+*.sqlite3-journal
+db/*.sqlite3
+
+# Byebug
+.byebug_history
+
+# Pry
+.pry_history
+
+# Yard documentation
+doc/
+.yardoc/
